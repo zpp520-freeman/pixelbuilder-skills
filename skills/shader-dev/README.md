@@ -4,7 +4,7 @@
 
 `v2026.11.11` · [SKILL.md](SKILL.md) · [LICENSE](LICENSE) · [NOTICE](NOTICE)
 
-[Download ZIP](../../downloads/shader-dev-2026.11.11.zip?raw=true)
+[Download ZIP from PixelBuilder](https://pixelbuilder.cn/api/open-source/9bbaee29-3e26-45e9-907c-864a17707bfd/download)
 
 SHA-256 `f4c76da01fec31d66dbb1babf8d18b85cccfc1c0e1df760d37ec36faf728236c`
 

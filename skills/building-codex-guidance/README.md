@@ -4,7 +4,7 @@
 
 `v2026.12.03` · [SKILL.md](SKILL.md) · [LICENSE](LICENSE) · [NOTICE](NOTICE)
 
-[Download ZIP](../../downloads/building-codex-guidance-2026.12.03.zip?raw=true)
+[Project and ZIP download](https://github.com/zpp520-freeman/pixelbuilder-building-design)
 
 SHA-256 `df5d11f560bce7d535fc956d859297c7fe597b5e0bc99d2a3a7fcb7f3559ea6a`
 

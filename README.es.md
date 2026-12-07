@@ -17,7 +17,7 @@ Planifica y revisa construcciones de Minecraft. Comprueba la distribución, la c
 
 `v2026.12.03` · `LicenseRef-PixelBuilder-NC-NoModification-2.0`
 
-[Descargar ZIP](downloads/building-codex-guidance-2026.12.03.zip?raw=true) · [Ver archivos](skills/building-codex-guidance/) · [LICENSE](skills/building-codex-guidance/LICENSE) · [NOTICE](skills/building-codex-guidance/NOTICE)
+[Descargar ZIP](https://github.com/zpp520-freeman/pixelbuilder-building-design) · [Ver archivos](https://github.com/zpp520-freeman/pixelbuilder-building-design) · [LICENSE](skills/building-codex-guidance/LICENSE) · [NOTICE](skills/building-codex-guidance/NOTICE)
 
 <a id="iris-shader-authoring"></a>
 ## Desarrollo y compilación de shaders para Iris
@@ -26,7 +26,7 @@ Escribe y corrige paquetes GLSL para Iris en Minecraft Java 1.21.1. Revisa las e
 
 `v2026.12.03` · `LicenseRef-PixelBuilder-NC-NoModification-2.0`
 
-[Descargar ZIP](downloads/iris-shader-authoring-2026.12.03.zip?raw=true) · [Ver archivos](skills/iris-shader-authoring/) · [LICENSE](skills/iris-shader-authoring/LICENSE) · [NOTICE](skills/iris-shader-authoring/NOTICE)
+[Descargar ZIP](https://github.com/zpp520-freeman/pixelbuilder-iris-shader-authoring) · [Ver archivos](https://github.com/zpp520-freeman/pixelbuilder-iris-shader-authoring) · [LICENSE](skills/iris-shader-authoring/LICENSE) · [NOTICE](skills/iris-shader-authoring/NOTICE)
 
 <a id="minecraft-modding"></a>
 ## Desarrollo y verificación de mods de Minecraft
@@ -35,7 +35,7 @@ Identifica la versión de Fabric, NeoForge o Forge en la configuración del proy
 
 `v2026.11.11` · `MIT`
 
-[Descargar ZIP](downloads/minecraft-modding-2026.11.11.zip?raw=true) · [Ver archivos](skills/minecraft-modding/) · [LICENSE](skills/minecraft-modding/LICENSE) · [NOTICE](skills/minecraft-modding/NOTICE) · [Fuente original](https://github.com/Jahrome907/minecraft-agent-skills/tree/dd57c5a97741cdc0eb5bb3a8f876581a4f09eeb0/plugins/minecraft-codex-skills/skills/minecraft-modding/)
+[Descargar ZIP](https://pixelbuilder.cn/api/open-source/f57c73a9-ea24-49a5-bcff-0436eda61627/download) · [Ver archivos](skills/minecraft-modding/) · [LICENSE](skills/minecraft-modding/LICENSE) · [NOTICE](skills/minecraft-modding/NOTICE) · [Fuente original](https://github.com/Jahrome907/minecraft-agent-skills/tree/dd57c5a97741cdc0eb5bb3a8f876581a4f09eeb0/plugins/minecraft-codex-skills/skills/minecraft-modding/)
 
 <a id="shader-dev"></a>
 ## Técnicas de sombreado GLSL
@@ -44,7 +44,7 @@ Consulta técnicas de iluminación, ruido, renderizado volumétrico y posprocesa
 
 `v2026.11.11` · `MIT`
 
-[Descargar ZIP](downloads/shader-dev-2026.11.11.zip?raw=true) · [Ver archivos](skills/shader-dev/) · [LICENSE](skills/shader-dev/LICENSE) · [NOTICE](skills/shader-dev/NOTICE) · [Fuente original](https://github.com/MiniMax-AI/skills/tree/60aaae52bb2af8162732751a4332f62a5fef518b/skills/shader-dev)
+[Descargar ZIP](https://pixelbuilder.cn/api/open-source/9bbaee29-3e26-45e9-907c-864a17707bfd/download) · [Ver archivos](skills/shader-dev/) · [LICENSE](skills/shader-dev/LICENSE) · [NOTICE](skills/shader-dev/NOTICE) · [Fuente original](https://github.com/MiniMax-AI/skills/tree/60aaae52bb2af8162732751a4332f62a5fef518b/skills/shader-dev)
 
 <a id="threejs-shaders"></a>
 ## Shaders GLSL para Three.js
@@ -53,7 +53,7 @@ Consulta fórmulas, patrones procedurales y efectos de materiales. Para llevarlo
 
 `v2026.11.11` · `MIT`
 
-[Descargar ZIP](downloads/threejs-shaders-2026.11.11.zip?raw=true) · [Ver archivos](skills/threejs-shaders/) · [LICENSE](skills/threejs-shaders/LICENSE) · [NOTICE](skills/threejs-shaders/NOTICE) · [Fuente original](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders)
+[Descargar ZIP](https://pixelbuilder.cn/api/open-source/ed42bacb-877b-4302-baa6-969d9a628d1d/download) · [Ver archivos](skills/threejs-shaders/) · [LICENSE](skills/threejs-shaders/LICENSE) · [NOTICE](skills/threejs-shaders/NOTICE) · [Fuente original](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders)
 
 <a id="threejs-postprocessing"></a>
 ## Posprocesado en Three.js
@@ -62,4 +62,4 @@ Explora el resplandor (bloom), el mapeo tonal y los efectos en espacio de pantal
 
 `v2026.11.11` · `MIT`
 
-[Descargar ZIP](downloads/threejs-postprocessing-2026.11.11.zip?raw=true) · [Ver archivos](skills/threejs-postprocessing/) · [LICENSE](skills/threejs-postprocessing/LICENSE) · [NOTICE](skills/threejs-postprocessing/NOTICE) · [Fuente original](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing)
+[Descargar ZIP](https://pixelbuilder.cn/api/open-source/5f964192-0f71-43b8-9b1f-8aef331d1ec5/download) · [Ver archivos](skills/threejs-postprocessing/) · [LICENSE](skills/threejs-postprocessing/LICENSE) · [NOTICE](skills/threejs-postprocessing/NOTICE) · [Fuente original](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing)

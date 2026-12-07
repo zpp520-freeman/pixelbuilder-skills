@@ -17,7 +17,7 @@ Minecraft 건축을 계획하면서 공간 배치, 이동 동선, 지지 구조�
 
 `v2026.12.03` · `LicenseRef-PixelBuilder-NC-NoModification-2.0`
 
-[ZIP 다운로드](downloads/building-codex-guidance-2026.12.03.zip?raw=true) · [파일 보기](skills/building-codex-guidance/) · [LICENSE](skills/building-codex-guidance/LICENSE) · [NOTICE](skills/building-codex-guidance/NOTICE)
+[ZIP 다운로드](https://github.com/zpp520-freeman/pixelbuilder-building-design) · [파일 보기](https://github.com/zpp520-freeman/pixelbuilder-building-design) · [LICENSE](skills/building-codex-guidance/LICENSE) · [NOTICE](skills/building-codex-guidance/NOTICE)
 
 <a id="iris-shader-authoring"></a>
 ## Iris 셰이더 작성 및 컴파일 검증
@@ -26,7 +26,7 @@ Minecraft Java 1.21.1의 Iris용 GLSL 셰이더 팩을 작성하거나 수정합
 
 `v2026.12.03` · `LicenseRef-PixelBuilder-NC-NoModification-2.0`
 
-[ZIP 다운로드](downloads/iris-shader-authoring-2026.12.03.zip?raw=true) · [파일 보기](skills/iris-shader-authoring/) · [LICENSE](skills/iris-shader-authoring/LICENSE) · [NOTICE](skills/iris-shader-authoring/NOTICE)
+[ZIP 다운로드](https://github.com/zpp520-freeman/pixelbuilder-iris-shader-authoring) · [파일 보기](https://github.com/zpp520-freeman/pixelbuilder-iris-shader-authoring) · [LICENSE](skills/iris-shader-authoring/LICENSE) · [NOTICE](skills/iris-shader-authoring/NOTICE)
 
 <a id="minecraft-modding"></a>
 ## Minecraft 모드 개발 및 빌드 검증
@@ -35,7 +35,7 @@ Minecraft Java 1.21.1의 Iris용 GLSL 셰이더 팩을 작성하거나 수정합
 
 `v2026.11.11` · `MIT`
 
-[ZIP 다운로드](downloads/minecraft-modding-2026.11.11.zip?raw=true) · [파일 보기](skills/minecraft-modding/) · [LICENSE](skills/minecraft-modding/LICENSE) · [NOTICE](skills/minecraft-modding/NOTICE) · [원본 출처](https://github.com/Jahrome907/minecraft-agent-skills/tree/dd57c5a97741cdc0eb5bb3a8f876581a4f09eeb0/plugins/minecraft-codex-skills/skills/minecraft-modding/)
+[ZIP 다운로드](https://pixelbuilder.cn/api/open-source/f57c73a9-ea24-49a5-bcff-0436eda61627/download) · [파일 보기](skills/minecraft-modding/) · [LICENSE](skills/minecraft-modding/LICENSE) · [NOTICE](skills/minecraft-modding/NOTICE) · [원본 출처](https://github.com/Jahrome907/minecraft-agent-skills/tree/dd57c5a97741cdc0eb5bb3a8f876581a4f09eeb0/plugins/minecraft-codex-skills/skills/minecraft-modding/)
 
 <a id="shader-dev"></a>
 ## GLSL 셰이더 기법
@@ -44,7 +44,7 @@ Minecraft Java 1.21.1의 Iris용 GLSL 셰이더 팩을 작성하거나 수정합
 
 `v2026.11.11` · `MIT`
 
-[ZIP 다운로드](downloads/shader-dev-2026.11.11.zip?raw=true) · [파일 보기](skills/shader-dev/) · [LICENSE](skills/shader-dev/LICENSE) · [NOTICE](skills/shader-dev/NOTICE) · [원본 출처](https://github.com/MiniMax-AI/skills/tree/60aaae52bb2af8162732751a4332f62a5fef518b/skills/shader-dev)
+[ZIP 다운로드](https://pixelbuilder.cn/api/open-source/9bbaee29-3e26-45e9-907c-864a17707bfd/download) · [파일 보기](skills/shader-dev/) · [LICENSE](skills/shader-dev/LICENSE) · [NOTICE](skills/shader-dev/NOTICE) · [원본 출처](https://github.com/MiniMax-AI/skills/tree/60aaae52bb2af8162732751a4332f62a5fef518b/skills/shader-dev)
 
 <a id="threejs-shaders"></a>
 ## Three.js GLSL 셰이더
@@ -53,7 +53,7 @@ Minecraft Java 1.21.1의 Iris용 GLSL 셰이더 팩을 작성하거나 수정합
 
 `v2026.11.11` · `MIT`
 
-[ZIP 다운로드](downloads/threejs-shaders-2026.11.11.zip?raw=true) · [파일 보기](skills/threejs-shaders/) · [LICENSE](skills/threejs-shaders/LICENSE) · [NOTICE](skills/threejs-shaders/NOTICE) · [원본 출처](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders)
+[ZIP 다운로드](https://pixelbuilder.cn/api/open-source/ed42bacb-877b-4302-baa6-969d9a628d1d/download) · [파일 보기](skills/threejs-shaders/) · [LICENSE](skills/threejs-shaders/LICENSE) · [NOTICE](skills/threejs-shaders/NOTICE) · [원본 출처](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders)
 
 <a id="threejs-postprocessing"></a>
 ## Three.js 후처리
@@ -62,4 +62,4 @@ Minecraft Java 1.21.1의 Iris용 GLSL 셰이더 팩을 작성하거나 수정합
 
 `v2026.11.11` · `MIT`
 
-[ZIP 다운로드](downloads/threejs-postprocessing-2026.11.11.zip?raw=true) · [파일 보기](skills/threejs-postprocessing/) · [LICENSE](skills/threejs-postprocessing/LICENSE) · [NOTICE](skills/threejs-postprocessing/NOTICE) · [원본 출처](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing)
+[ZIP 다운로드](https://pixelbuilder.cn/api/open-source/5f964192-0f71-43b8-9b1f-8aef331d1ec5/download) · [파일 보기](skills/threejs-postprocessing/) · [LICENSE](skills/threejs-postprocessing/LICENSE) · [NOTICE](skills/threejs-postprocessing/NOTICE) · [원본 출처](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing)

@@ -4,7 +4,7 @@
 
 `v2026.11.11` · [SKILL.md](SKILL.md) · [LICENSE](LICENSE) · [NOTICE](NOTICE)
 
-[Download ZIP](../../downloads/threejs-shaders-2026.11.11.zip?raw=true)
+[Download ZIP from PixelBuilder](https://pixelbuilder.cn/api/open-source/ed42bacb-877b-4302-baa6-969d9a628d1d/download)
 
 SHA-256 `a1f049a29c1705a29b571b444a7fdd8a73323e170cf9abb46b271b44917a5302`
 

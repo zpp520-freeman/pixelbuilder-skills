@@ -4,7 +4,7 @@
 
 `v2026.11.11` · [SKILL.md](SKILL.md) · [LICENSE](LICENSE) · [NOTICE](NOTICE)
 
-[Download ZIP](../../downloads/minecraft-modding-2026.11.11.zip?raw=true)
+[Download ZIP from PixelBuilder](https://pixelbuilder.cn/api/open-source/f57c73a9-ea24-49a5-bcff-0436eda61627/download)
 
 SHA-256 `fb2c0400769637841b60c64808b6a37bd168a6b1cade92f4765eab12ef84fb32`
 

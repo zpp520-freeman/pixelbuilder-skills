@@ -17,7 +17,7 @@
 
 `v2026.12.03` · `LicenseRef-PixelBuilder-NC-NoModification-2.0`
 
-[下载 ZIP](downloads/building-codex-guidance-2026.12.03.zip?raw=true) · [打开技能目录](skills/building-codex-guidance/) · [LICENSE](skills/building-codex-guidance/LICENSE) · [NOTICE](skills/building-codex-guidance/NOTICE)
+[下载 ZIP](https://github.com/zpp520-freeman/pixelbuilder-building-design) · [打开技能目录](https://github.com/zpp520-freeman/pixelbuilder-building-design) · [LICENSE](skills/building-codex-guidance/LICENSE) · [NOTICE](skills/building-codex-guidance/NOTICE)
 
 <a id="iris-shader-authoring"></a>
 ## Iris 光影 · 编写与编译验收
@@ -26,7 +26,7 @@
 
 `v2026.12.03` · `LicenseRef-PixelBuilder-NC-NoModification-2.0`
 
-[下载 ZIP](downloads/iris-shader-authoring-2026.12.03.zip?raw=true) · [打开技能目录](skills/iris-shader-authoring/) · [LICENSE](skills/iris-shader-authoring/LICENSE) · [NOTICE](skills/iris-shader-authoring/NOTICE)
+[下载 ZIP](https://github.com/zpp520-freeman/pixelbuilder-iris-shader-authoring) · [打开技能目录](https://github.com/zpp520-freeman/pixelbuilder-iris-shader-authoring) · [LICENSE](skills/iris-shader-authoring/LICENSE) · [NOTICE](skills/iris-shader-authoring/NOTICE)
 
 <a id="minecraft-modding"></a>
 ## Minecraft 模组 · 开发与构建规范
@@ -35,7 +35,7 @@
 
 `v2026.11.11` · `MIT`
 
-[下载 ZIP](downloads/minecraft-modding-2026.11.11.zip?raw=true) · [打开技能目录](skills/minecraft-modding/) · [LICENSE](skills/minecraft-modding/LICENSE) · [NOTICE](skills/minecraft-modding/NOTICE) · [上游来源](https://github.com/Jahrome907/minecraft-agent-skills/tree/dd57c5a97741cdc0eb5bb3a8f876581a4f09eeb0/plugins/minecraft-codex-skills/skills/minecraft-modding/)
+[下载 ZIP](https://pixelbuilder.cn/api/open-source/f57c73a9-ea24-49a5-bcff-0436eda61627/download) · [打开技能目录](skills/minecraft-modding/) · [LICENSE](skills/minecraft-modding/LICENSE) · [NOTICE](skills/minecraft-modding/NOTICE) · [上游来源](https://github.com/Jahrome907/minecraft-agent-skills/tree/dd57c5a97741cdc0eb5bb3a8f876581a4f09eeb0/plugins/minecraft-codex-skills/skills/minecraft-modding/)
 
 <a id="shader-dev"></a>
 ## GLSL · 光影技法库
@@ -44,7 +44,7 @@
 
 `v2026.11.11` · `MIT`
 
-[下载 ZIP](downloads/shader-dev-2026.11.11.zip?raw=true) · [打开技能目录](skills/shader-dev/) · [LICENSE](skills/shader-dev/LICENSE) · [NOTICE](skills/shader-dev/NOTICE) · [上游来源](https://github.com/MiniMax-AI/skills/tree/60aaae52bb2af8162732751a4332f62a5fef518b/skills/shader-dev)
+[下载 ZIP](https://pixelbuilder.cn/api/open-source/9bbaee29-3e26-45e9-907c-864a17707bfd/download) · [打开技能目录](skills/shader-dev/) · [LICENSE](skills/shader-dev/LICENSE) · [NOTICE](skills/shader-dev/NOTICE) · [上游来源](https://github.com/MiniMax-AI/skills/tree/60aaae52bb2af8162732751a4332f62a5fef518b/skills/shader-dev)
 
 <a id="threejs-shaders"></a>
 ## Three.js · GLSL 着色器
@@ -53,7 +53,7 @@
 
 `v2026.11.11` · `MIT`
 
-[下载 ZIP](downloads/threejs-shaders-2026.11.11.zip?raw=true) · [打开技能目录](skills/threejs-shaders/) · [LICENSE](skills/threejs-shaders/LICENSE) · [NOTICE](skills/threejs-shaders/NOTICE) · [上游来源](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders)
+[下载 ZIP](https://pixelbuilder.cn/api/open-source/ed42bacb-877b-4302-baa6-969d9a628d1d/download) · [打开技能目录](skills/threejs-shaders/) · [LICENSE](skills/threejs-shaders/LICENSE) · [NOTICE](skills/threejs-shaders/NOTICE) · [上游来源](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders)
 
 <a id="threejs-postprocessing"></a>
 ## Three.js · 后期处理
@@ -62,4 +62,4 @@
 
 `v2026.11.11` · `MIT`
 
-[下载 ZIP](downloads/threejs-postprocessing-2026.11.11.zip?raw=true) · [打开技能目录](skills/threejs-postprocessing/) · [LICENSE](skills/threejs-postprocessing/LICENSE) · [NOTICE](skills/threejs-postprocessing/NOTICE) · [上游来源](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing)
+[下载 ZIP](https://pixelbuilder.cn/api/open-source/5f964192-0f71-43b8-9b1f-8aef331d1ec5/download) · [打开技能目录](skills/threejs-postprocessing/) · [LICENSE](skills/threejs-postprocessing/LICENSE) · [NOTICE](skills/threejs-postprocessing/NOTICE) · [上游来源](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing)

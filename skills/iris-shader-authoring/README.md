@@ -4,7 +4,7 @@
 
 `v2026.12.03` · [SKILL.md](SKILL.md) · [LICENSE](LICENSE) · [NOTICE](NOTICE)
 
-[Download ZIP](../../downloads/iris-shader-authoring-2026.12.03.zip?raw=true)
+[Project and ZIP download](https://github.com/zpp520-freeman/pixelbuilder-iris-shader-authoring)
 
 SHA-256 `44c0ec3c62a925b5f40283ef9aa315e1cddf396a617119d270a478a62539c9df`
 

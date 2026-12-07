@@ -4,7 +4,7 @@
 
 `v2026.11.11` · [SKILL.md](SKILL.md) · [LICENSE](LICENSE) · [NOTICE](NOTICE)
 
-[Download ZIP](../../downloads/threejs-postprocessing-2026.11.11.zip?raw=true)
+[Download ZIP from PixelBuilder](https://pixelbuilder.cn/api/open-source/5f964192-0f71-43b8-9b1f-8aef331d1ec5/download)
 
 SHA-256 `7389e2e8afc699d2f81a97e0a92e609bb843a72819f6c21f64b61aa63166888a`
 
